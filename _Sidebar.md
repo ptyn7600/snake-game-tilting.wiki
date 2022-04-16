@@ -3,9 +3,14 @@
 ### [Flow chart](https://github.com/ptyn7600/snake-game-tilting/wiki/Flow-Chart) <br/>
 ### [Video Demonstration](https://github.com/ptyn7600/snake-game-tilting/wiki/Video-Demonstration) <br/>
 
+# Hardware
+### [Parts]() <br/>
+### [Schematics]() <br/>
+
+# Software
+### [Setting up Environment]()<br/>
+
 # How to build
-### [Parts Summary]() <br/>
-### [Wiring]() <br/>
 ### [Accelerometer]() <br/>
 ### [Joystick]() <br/>
 ### [OLED Display]() <br/>
