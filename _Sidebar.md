@@ -1,9 +1,9 @@
 # Overview
-## [Introduction]()
-## [Flow chart]()
-## [Video Demonstration]()
+* [Introduction]()
+* [Flow chart]()
+* [Video Demonstration]()
 
 # How to build
-## Parts Summary
-## Wiring 
-## 
+* [Parts Summary]()
+* [Wiring]()
+* 
