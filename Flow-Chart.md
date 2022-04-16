@@ -1,1 +1,1 @@
-![Flow chart](https://github.com/ptyn7600/snake-game-tilting/blob/28a2d749cecca733a32de2f2464087bb58893a9e/Images/flow_Chart.png)
+![Flow chart](https://github.com/ptyn7600/snake-game-tilting/blob/main/Images/flow_Chart.png)
