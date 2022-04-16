@@ -1,6 +1,6 @@
 # Overview
 ### [Introduction]() <br/>
-### [Flow chart]() <br/>
+### [Flow chart](https://github.com/ptyn7600/snake-game-tilting/wiki/Flow-Chart) <br/>
 ### [Video Demonstration]() <br/>
 
 # How to build
