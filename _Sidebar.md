@@ -1,8 +1,8 @@
 # Overview
-[Introduction]()
-[Flow chart]()
-[Video Demonstration]()
+[Introduction]() <br/>
+[Flow chart]() <br/>
+[Video Demonstration]() <br/>
 
 # How to build
-[Parts Summary]()
-[Wiring]()
+[Parts Summary]() <br/>
+[Wiring]() <br/>
