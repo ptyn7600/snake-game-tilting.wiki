@@ -6,3 +6,12 @@
 # How to build
 ### [Parts Summary]() <br/>
 ### [Wiring]() <br/>
+### [Accelerometer]() <br/>
+### [Joystick]() <br/>
+### [OLED Display]() <br/>
+### [Put All Together]() <br/>
+
+# Summary
+### [Conclusion]()
+### [Reference]()
+
