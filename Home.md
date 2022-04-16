@@ -1,1 +1,1 @@
-Welcome to the snake-game-tilting wiki!
+Welcome to the Snake Game Project! Please refer to the sidebar menu to find more details about the project. Hope you will enjoy the game and learn something from this small project.
