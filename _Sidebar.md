@@ -5,7 +5,7 @@
 
 # Hardware
 ### [Parts](https://github.com/ptyn7600/snake-game-tilting/wiki/Parts) <br/>
-### [Schematics]() <br/>
+### [Schematics](https://github.com/ptyn7600/snake-game-tilting/wiki/Schematics) <br/>
 
 # Software
 ### [Setting up Environment]()<br/>
