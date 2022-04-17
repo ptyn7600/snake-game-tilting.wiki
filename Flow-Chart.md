@@ -1,4 +1,3 @@
-# Diagram
 Figure 1 shows the flow of the program. Let me explain it to you in detail.<br/>
 
 <p align = "center">
