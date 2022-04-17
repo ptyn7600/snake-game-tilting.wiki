@@ -14,4 +14,3 @@ Table below summarizes all the main parts used in this project. If you click on 
 |[Stackable Arduino Shield (Optional)](https://www.amazon.com/Adafruit-Proto-Shield-Arduino-Kit/dp/B00N426HCG/ref=sr_1_5?crid=15LHGCOO863VG&keywords=Arduino+shield&qid=1650164986&sprefix=arduino+shield%2Caps%2C64&sr=8-5)| N/A |
 
 <div align="left">
-adfadfa
