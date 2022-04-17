@@ -7,4 +7,4 @@ If you don't know what a snake game is, please refer to [this video]() to have a
 * In the wall block mode, the snake cannot get through the wall. So, the game is over when the snake bumps into the wall
 
 # What makes this project different
-Compared to the classic snake game, you can not only control the snake by using the joystick but also by tilting the screen. So, let's get started. I hope you will enjoy this project and successfully build one for yourself. Good luck!
+Compared to the classic snake game, you can control the snake not only by using the joystick but also by tilting the screen. So, let's get started. I hope you will enjoy this project and successfully build one for yourself. Good luck!
