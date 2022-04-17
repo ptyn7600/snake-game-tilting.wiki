@@ -8,7 +8,7 @@
 ### [Schematics](https://github.com/ptyn7600/snake-game-tilting/wiki/Schematics) <br/>
 
 # Software
-### [Setting up Environment]()<br/>
+### [Setting up Environment](https://github.com/ptyn7600/snake-game-tilting/wiki/Setting-up-Environment)<br/>
 
 # How to build
 ### [Accelerometer]() <br/>
