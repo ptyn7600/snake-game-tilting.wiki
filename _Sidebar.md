@@ -4,7 +4,7 @@
 ### [Video Demonstration](https://github.com/ptyn7600/snake-game-tilting/wiki/Video-Demonstration) <br/>
 
 # Hardware
-### [Parts]() <br/>
+### [Parts](https://github.com/ptyn7600/snake-game-tilting/wiki/Parts) <br/>
 ### [Schematics]() <br/>
 
 # Software
