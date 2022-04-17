@@ -14,7 +14,7 @@
 ### [Accelerometer](https://github.com/ptyn7600/snake-game-tilting/wiki/Accelerometer) <br/>
 ### [Joystick](https://github.com/ptyn7600/snake-game-tilting/wiki/Joystick) <br/>
 ### [OLED Display](https://github.com/ptyn7600/snake-game-tilting/wiki/OLED-Display) <br/>
-### [Put All Together]() <br/>
+### [Put All Together](https://github.com/ptyn7600/snake-game-tilting/wiki/Pull-All-Together) <br/>
 
 # Conclusion
 ### [Summary]()<br/>
