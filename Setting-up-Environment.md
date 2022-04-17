@@ -1,0 +1,1 @@
+We are using Arduino IDE in this project. If this is the first time you use Arduino IDE, please refer to [this link](https://www.arduino.cc/en/Guide/ArduinoUno) to download and install the Arduino IDE. After setting up the Arduino, make sure that you can open this window, shown in the image below, in your desktop.
