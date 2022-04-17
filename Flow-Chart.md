@@ -1,11 +1,11 @@
-Figure 1 shows the flow of the program. Let me explain it to you in detail.<br/>
-
 <p align = "center">
-<img src = "https://github.com/ptyn7600/snake-game-tilting/blob/main/Images/flow_Chart.png">
+<img src = "https://github.com/ptyn7600/snake-game-tilting/blob/main/Images/flow_Chart.png" width="800">
 </p>
 <p align = "center">
 <b>Figure 1 - Flow Chart of the Program
 </p>
+
+Figure 1 shows the flow of the program. Let me explain it to you in detail.<br/>
 
 First, we enter *setup* where we set up the output/input pin, an accelerometer, and serial print for debugging purposes. Then we enter *welcome* where we simply just show the name of the game. It then enters the *loop* stage where the game actually starts. We first reset the game and let the users choose the game mode, including how they want to control it and if the wall is open or blocked. We use a while loop with a *flag* variable as an indicator if the game is over or continues. If the game is over, it will go back to the *reset* stage and start another new game. 
 
