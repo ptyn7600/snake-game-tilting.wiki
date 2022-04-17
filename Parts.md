@@ -1,6 +1,8 @@
-Table below summarizes all the main parts used in this project. If you click on the part, it will link to the page where you can buy it. The table also gives you either the data sheet of the part or the tutorial of how to interface it with the Arduino. Before integrating all the parts, we will test each part individually to make sure the part works properly. Doing this also ease the debugging process if we encounter any errors.
-Note: Besides those parts, we also need some wires.
- 
+Table below summarizes all the main parts used in this project. If you click on the part, it will link to the page where you can buy it. The table also gives you either the data sheet of the part or the tutorial of how to interface it with the Arduino. Before integrating all the parts, we will test each part individually to make sure the part works properly. Doing this also ease the debugging process if we encounter any errors. That's why I included the tutorial for using each part. <br/><br/>
+<u>Note:</u> Besides those parts, we also need some wires.
+<div align="center">
+<b> Table 1 - Summary of parts used in the project
+<div align="center">
 
 |     Parts             |     Datasheet/Tutorial     |
 | --------------------- | ---------------------------|
@@ -10,3 +12,6 @@ Note: Besides those parts, we also need some wires.
 | [OLED](https://www.amazon.com/gp/product/B06XRBYJR8/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&psc=1)                  |   [Tutorial](https://create.arduino.cc/projecthub/najad/interfacing-and-displaying-images-on-oled-59344a)               |
 |[Breadboard](https://www.amazon.com/DaFuRui-tie-Points-Solderless-Breadboard-Compatible/dp/B07KGQ7H8B/ref=sr_1_1_sspa?crid=3NIVI74OPDLGC&keywords=mini+breadboard&qid=1650165041&sprefix=mini+breadboar%2Caps%2C81&sr=8-1-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUExM1g2V01QN01PSEU3JmVuY3J5cHRlZElkPUEwMDM3MTMxTUlLT0VOUVMxUE1CJmVuY3J5cHRlZEFkSWQ9QTA1NjYwOTUySDNCUDdFUFc0V1pDJndpZGdldE5hbWU9c3BfYXRmJmFjdGlvbj1jbGlja1JlZGlyZWN0JmRvTm90TG9nQ2xpY2s9dHJ1ZQ==)| N/A |
 |[Stackable Arduino Shield (Optional)](https://www.amazon.com/Adafruit-Proto-Shield-Arduino-Kit/dp/B00N426HCG/ref=sr_1_5?crid=15LHGCOO863VG&keywords=Arduino+shield&qid=1650164986&sprefix=arduino+shield%2Caps%2C64&sr=8-5)| N/A |
+
+<div align="left">
+adfadfa
