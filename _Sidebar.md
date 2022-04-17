@@ -16,7 +16,9 @@
 ### [OLED Display]() <br/>
 ### [Put All Together]() <br/>
 
-# Summary
-### [Conclusion]()<br/>
+# Conclusion
+### [Summary]()<br/>
+### [Appendix]()<br/>
 ### [Reference]()<br/>
+
 
