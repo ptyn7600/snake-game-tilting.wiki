@@ -12,7 +12,7 @@
 
 # How to build
 ### [Accelerometer](https://github.com/ptyn7600/snake-game-tilting/wiki/Accelerometer) <br/>
-### [Joystick]() <br/>
+### [Joystick](https://github.com/ptyn7600/snake-game-tilting/wiki/Joystick) <br/>
 ### [OLED Display]() <br/>
 ### [Put All Together]() <br/>
 
