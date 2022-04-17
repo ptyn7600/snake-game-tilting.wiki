@@ -11,7 +11,7 @@
 ### [Setting up Environment](https://github.com/ptyn7600/snake-game-tilting/wiki/Setting-up-Environment)<br/>
 
 # How to build
-### [Accelerometer]() <br/>
+### [Accelerometer](https://github.com/ptyn7600/snake-game-tilting/wiki/Accelerometer) <br/>
 ### [Joystick]() <br/>
 ### [OLED Display]() <br/>
 ### [Put All Together]() <br/>
