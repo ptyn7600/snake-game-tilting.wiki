@@ -1,1 +1,1 @@
-For now, you have everything
+For now, you know how to use all the parts in the project individually. Then, it's time to put all of them together. 
