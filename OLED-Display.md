@@ -1,5 +1,7 @@
 # What is OLED Display?
 
+https://github.com/ptyn7600/snake-game-tilting/blob/main/Images/OLED.jpeg
+
 # How to interface it with Arduino
 
 ## Description
