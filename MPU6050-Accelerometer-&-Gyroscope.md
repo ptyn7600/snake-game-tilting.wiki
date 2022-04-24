@@ -66,6 +66,6 @@ else if(accelerometer_y > 5000) // LEFT
 Here is the video showing me testing the accelerometer.
 
 ## Using Accelerometer in this Project
-int read_accelerometer() function in the [Snake Game Code](https://github.com/ptyn7600/snake-game-tilting/blob/main/Snake_Game/Snake_Game.ino) use exactly what we have earlier. This function reads the data from the MPU6050 and identify which direction it points to.
+read_accelerometer() function in the [Snake Game Code](https://github.com/ptyn7600/snake-game-tilting/blob/main/Snake_Game/Snake_Game.ino) uses exactly what we have earlier. This function reads the data from the MPU6050 and identify which direction it points to.
 
 
