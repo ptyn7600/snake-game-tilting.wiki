@@ -17,8 +17,8 @@
 ### [Put All Together](https://github.com/ptyn7600/snake-game-tilting/wiki/Pull-All-Together) <br/>
 
 # Conclusion
-### [Summary](https://github.com/ptyn7600/snake-game-tilting/wiki/Summary)<br/>
 ### [Testing & Defensive Code](https://github.com/ptyn7600/snake-game-tilting/wiki/Testing-&-Defensive-Code)
+### [Summary](https://github.com/ptyn7600/snake-game-tilting/wiki/Summary)<br/>
 ### [Reference](https://github.com/ptyn7600/snake-game-tilting/wiki/Reference)<br/>
 
 
