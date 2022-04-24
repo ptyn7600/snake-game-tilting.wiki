@@ -1,5 +1,7 @@
 # What is joystick?
 
+
+https://github.com/ptyn7600/snake-game-tilting/blob/main/Images/joystick-potentiometer.png
 # How to interface it with Arduino
 
 ## Description
