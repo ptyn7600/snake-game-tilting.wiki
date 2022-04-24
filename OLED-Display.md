@@ -17,7 +17,7 @@ If you are into how the OLED display works, please refer to this [link](https://
 In this project, we use the OLED display to display the whole game. To show the snake or any thing is moving or changing, we actually simply changing the display for every a certain amount of time, say 20ms in our project. You can definitely change this in the code. The OLED Display is using the I2C communication to interact with the Arduino. Let's move on testing it. 
 
 ## Hardware - Schematics
-<img align="right" width="500" height="250" src="https://github.com/ptyn7600/snake-game-tilting/blob/d679c64f318ea1b0a1182fe835c29d7803050e4f/Images/helloWorldOLED.jpg">
+<img align="right" width="500" height="250" src="https://github.com/ptyn7600/snake-game-tilting/blob/3461d7f15cdd8bc90e157fdbc8022a721c957da2/Images/oled.png">
 
 &emsp; <b>Table 2 - Interface OLED
 
