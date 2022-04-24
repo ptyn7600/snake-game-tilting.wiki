@@ -1,4 +1,4 @@
-Table below summarizes all the main parts used in this project. If you click on the part, it will link to the page where you can buy it. The table also gives you either the data sheet of the part or the tutorial of how to interface it with the Arduino. Before integrating all the parts, we will test each part individually to make sure the part works properly. Doing this also ease the debugging process if we encounter any errors. That's why I included the tutorial for using each part. <br/><br/>
+Table 1 below summarizes all the main parts used in this project. If you click on the part, it will link to the page where you can buy it. The table also gives you either the data sheet of the part or the tutorial of how to interface it with the Arduino. Before integrating all the parts, we will test each part individually to make sure the part works properly. Doing this also ease the debugging process if we encounter any errors. That's why I included the tutorial for using each part. <br/><br/>
 <u>Note:</u> Besides those parts, we also need some wires.
 <div align="center">
 <b> Table 1 - Summary of parts used in the project
