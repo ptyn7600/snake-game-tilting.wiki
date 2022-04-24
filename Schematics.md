@@ -10,7 +10,7 @@ Figure 1 shows the image of the prototype I built.
 
 # Schematics of the System
 Below is the schematic of how to wire up with Arduino in this project. <br/> <br/>
-<img align="right" width="550" height="250" src="https://github.com/ptyn7600/snake-game-tilting/blob/3461d7f15cdd8bc90e157fdbc8022a721c957da2/Images/oled.png">
+<img align="right" width="550" height="250" src="https://github.com/ptyn7600/snake-game-tilting/blob/6631c960aad14a4ed7882d9284d41a23bec91c15/Images/accelerometer.png">
 
 &emsp; <b>Table 1 - Interface Accelerometer
 |         Parts |     Ports     |
