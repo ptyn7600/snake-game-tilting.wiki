@@ -51,10 +51,6 @@ if (xPosition > 500) // RIGHT
 if (digitalRead(PinSW) == LOW) // PRESSDOWN
 ```
 
-## Demonstration Video
-
-Here is the [video]() showing me testing the joystick.
-
 ## Using Joystick in this Project
 
 read_key() function in the [Snake Game Code](https://github.com/ptyn7600/snake-game-tilting/blob/main/Snake_Game/Snake_Game.ino) uses exactly what we have earlier. This function reads the data from the joystick and identify which direction it points to.
