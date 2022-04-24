@@ -13,7 +13,7 @@ Below is the schematic of how to wire up with Arduino in this project. <br/> <br
 <img align="right" width="550" height="250" src="https://github.com/ptyn7600/snake-game-tilting/blob/3461d7f15cdd8bc90e157fdbc8022a721c957da2/Images/oled.png">
 
 &emsp; &emsp; &emsp; &emsp; <b>Table 1 - Wiring 
-| <div style="width:10px">Parts</div> |     Ports     |
+|         Parts |     Ports     |
 | ------------- | ------------- |
 | Accelerometer VCC    |     5V        |
 | Accelerometer GND    |     GND       |
