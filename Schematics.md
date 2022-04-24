@@ -34,7 +34,7 @@ Below is the schematic of how to wire up with Arduino in this project. <br/> <br
 
 
 <br/><br/>
-<img align="right" width="550" height="250" src="https://github.com/ptyn7600/snake-game-tilting/blob/3461d7f15cdd8bc90e157fdbc8022a721c957da2/Images/oled.png">
+<img align="right" width="550" height="250" src="https://github.com/ptyn7600/snake-game-tilting/blob/34df085e46b404963a3f8f79e82e02a552c2bd02/Images/joystick.png">
 
 &emsp; <b>Table 3 - Interface joystick 
 |     Parts     |     Ports     |
