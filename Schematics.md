@@ -10,13 +10,38 @@ Figure 1 shows the image of the prototype I built.
 
 # Schematics of the System
 Below is the schematic of how to wire up with Arduino in this project. <br/> <br/>
-<img align="right" width="550" height="250" src="https://github.com/ptyn7600/PIR-motion-sensor/blob/504d44a2c7a1012011a1051d0d1e89a504bf9f54/Images/Arduino-Circuit.png" >
+<img align="right" width="550" height="250" src="https://github.com/ptyn7600/snake-game-tilting/blob/3461d7f15cdd8bc90e157fdbc8022a721c957da2/Images/oled.png">
+
+&emsp; &emsp; &emsp; &emsp; <b>Table 1 - Wiring 
+| <div style="width:10px">Parts</div> |     Ports     |
+| ------------- | ------------- |
+| Accelerometer VCC    |     5V        |
+| Accelerometer GND    |     GND       |
+| Accelerometer SCL    |  Analog A5    |
+| Accelerometer SDA    |  Analog A4    |
+
+<br/><br/>
+<img align="right" width="550" height="250" src="https://github.com/ptyn7600/snake-game-tilting/blob/3461d7f15cdd8bc90e157fdbc8022a721c957da2/Images/oled.png">
+
+&emsp; &emsp; &emsp; &emsp; <b>Table 2 - Wiring 
 
 |     Parts     |     Ports     |
 | ------------- | ------------- |
-| Sensor VCC    |     5V        |
-| Sensor GND    |     GND       |
-| Sensor Output |   Digital 2   |
-| LED           |   Digital 13  |
+| OLED SDA      |   Analog A4   |
+| OLED SCL      |   Analog A5   |
+| OLED VCC      |     5V        |
+| OLED GND      |     GND       |
 
-<br clear="right"/>
+
+<br/><br/>
+<img align="right" width="550" height="250" src="https://github.com/ptyn7600/snake-game-tilting/blob/3461d7f15cdd8bc90e157fdbc8022a721c957da2/Images/oled.png">
+
+&emsp; &emsp; &emsp; &emsp; <b>Table 2 - Wiring 
+|     Parts     |     Ports     |
+| ------------- | ------------- |
+| Joystick GND  |     GND       |
+| Joystick 5V   |     5V        |
+| Joystick URX  |   Analog A0   |
+| Joystick URY  |   Analog A1   |
+| Joystick SW   |   Digital 2   |
+
