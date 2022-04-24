@@ -62,7 +62,6 @@ else if(accelerometer_x > 5000) // UP
 else if(accelerometer_y < -5000) // RIGHT
 else if(accelerometer_y > 5000) // LEFT
 ```
-
 ## Using Accelerometer in this Project
 
 read_accelerometer() function in the [Snake Game Code](https://github.com/ptyn7600/snake-game-tilting/blob/main/Snake_Game/Snake_Game.ino) uses exactly what we have earlier. This function reads the data from the MPU6050 and identify which direction it points to.
