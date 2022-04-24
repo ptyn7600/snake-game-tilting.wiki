@@ -35,5 +35,6 @@ In the snake game, similar to the accelerometer, we use the joystick to control 
 ## Demonstration Video
 
 ## Using Joystick in this Project
+read_key()
 
 
