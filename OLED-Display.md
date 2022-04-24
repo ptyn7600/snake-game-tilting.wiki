@@ -32,7 +32,7 @@ In this project, we use the OLED display to display the whole game. To show the 
 Once you set up your OLED with the Arduino shown the schematics section, you are ready to try this [testing code](https://github.com/ptyn7600/snake-game-tilting/blob/main/HelloWorld/HelloWorld.ino). It will print out "Hello World" to the screen, shown in Image 2 below. 
 
 <p align="center">
-<img width="700" height="250" src="https://github.com/ptyn7600/snake-game-tilting/blob/main/Images/hellowordOLED.png">
+<img width="700" height="250" src="https://github.com/ptyn7600/snake-game-tilting/blob/d679c64f318ea1b0a1182fe835c29d7803050e4f/Images/helloWorldOLED.jpg">
 
 <p align="center">
 <b> Image 2 - OLED display "Hello World"
