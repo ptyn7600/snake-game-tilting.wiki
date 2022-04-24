@@ -12,7 +12,7 @@ Figure 1 shows the image of the prototype I built.
 Below is the schematic of how to wire up with Arduino in this project. <br/> <br/>
 <img align="right" width="550" height="250" src="https://github.com/ptyn7600/snake-game-tilting/blob/3461d7f15cdd8bc90e157fdbc8022a721c957da2/Images/oled.png">
 
-&emsp; &emsp; &emsp; &emsp; <b>Table 1 - Wiring 
+&emsp; &emsp; &emsp; <b>Table 1 - Interface Accelerometer
 |         Parts |     Ports     |
 | ------------- | ------------- |
 | Accelerometer VCC    |     5V        |
@@ -23,7 +23,7 @@ Below is the schematic of how to wire up with Arduino in this project. <br/> <br
 <br/><br/>
 <img align="right" width="550" height="250" src="https://github.com/ptyn7600/snake-game-tilting/blob/3461d7f15cdd8bc90e157fdbc8022a721c957da2/Images/oled.png">
 
-&emsp; &emsp; &emsp; &emsp; <b>Table 2 - Wiring 
+&emsp; &emsp; &emsp; <b>Table 2 - Interface OLED
 
 |     Parts     |     Ports     |
 | ------------- | ------------- |
@@ -36,7 +36,7 @@ Below is the schematic of how to wire up with Arduino in this project. <br/> <br
 <br/><br/>
 <img align="right" width="550" height="250" src="https://github.com/ptyn7600/snake-game-tilting/blob/3461d7f15cdd8bc90e157fdbc8022a721c957da2/Images/oled.png">
 
-&emsp; &emsp; &emsp; &emsp; <b>Table 2 - Wiring 
+&emsp; &emsp; &emsp; <b>Table 3 - Interface joystick 
 |     Parts     |     Ports     |
 | ------------- | ------------- |
 | Joystick GND  |     GND       |
