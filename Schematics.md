@@ -1,6 +1,8 @@
 # Real Image of the System
 Figure 1 shows the image of the prototype I built. 
 
+![Figure 1. Prototype](https://github.com/ptyn7600/snake-game-tilting/blob/f21aca9e72c8fe514d680a34d8ced29c3753c876/Images/prototype.HEIC)
+
 # Schematics of the System
 Below is the schematic of how to wire up with Arduino in this project. <br/> <br/>
 
