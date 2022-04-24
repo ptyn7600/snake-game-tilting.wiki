@@ -1,7 +1,7 @@
 # Real Image of the System
 Figure 1 shows the image of the prototype I built. 
 
-<img src = "https://github.com/ptyn7600/snake-game-tilting/blob/f21aca9e72c8fe514d680a34d8ced29c3753c876/Images/prototype.HEIC" width="800">
+<img src = "Images/prototype.HEIC" width="800">
 </p>
 <p align = "center">
 <b>Figure 1 - Prototype
