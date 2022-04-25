@@ -1,5 +1,5 @@
 
-Now, you finally be able to build your own game. In this section, I will talk about how we can test our program and discuss defensive code 
+Now, you finally be able to build your own game. In this section, I will talk about how we can test our program and discuss defensive code.
 
 ## Testing
 
